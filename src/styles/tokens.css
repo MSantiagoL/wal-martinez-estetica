@@ -28,7 +28,7 @@
 
 @media (max-width: 760px) {
   :root {
-    --nav-h: 82px;
+    --nav-h: 98px;
     --borda: 1px;
     --raio: 14px;
     --sombra-caixa: none;

@@ -79,13 +79,15 @@
 }
 
 .areas__rotulo {
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--cor-papel) 86%, transparent);
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--cor-tinta);
   white-space: nowrap;
-  text-shadow: 0 0 10px var(--cor-papel), 0 0 6px var(--cor-quente);
 }
 
 .areas__risco {
@@ -108,8 +110,9 @@
 .areas__marca--sobrancelhas { left: 66%; top: 32%; }
 .areas__marca--pele { left: 56%; top: 46%; }
 .areas__marca--depilacao { left: 68%; top: 66%; }
-.areas__marca--corpo { left: 28%; top: 86%; }
-.areas__marca--fisio { left: 52%; top: 82%; }
+.areas__marca--corpo { left: 24%; top: 88%; }
+.areas__marca--fisio { left: 48%; top: 78%; }
+.areas__marca--miofascial { left: 58%; top: 88%; }
 
 .areas__lista {
   position: absolute;
@@ -144,8 +147,9 @@
   .areas__marca--sobrancelhas { left: 66%; top: 32%; }
   .areas__marca--pele { left: 56%; top: 46%; }
   .areas__marca--depilacao { left: 68%; top: 66%; }
-  .areas__marca--corpo { left: 34%; top: 86%; }
-  .areas__marca--fisio { left: 52%; top: 82%; }
+  .areas__marca--corpo { left: 30%; top: 90%; }
+  .areas__marca--fisio { left: 50%; top: 76%; }
+  .areas__marca--miofascial { left: 56%; top: 90%; }
 }
 
 @media (min-width: 761px) {
