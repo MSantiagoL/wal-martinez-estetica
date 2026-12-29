@@ -28,12 +28,18 @@
 }
 
 .hero__titulo {
+  display: grid;
+  gap: 0.2em;
   font-family: var(--ff-texto);
-  font-size: clamp(15px, 3.6vw, 22px);
+  font-size: clamp(14px, 3.4vw, 22px);
   font-weight: 500;
-  line-height: 1.4;
+  line-height: 1.625;
   letter-spacing: 0;
   max-width: 36ch;
+}
+
+.hero__titulo span {
+  display: block;
 }
 
 .hero__frase {
@@ -69,6 +75,32 @@
   justify-self: center;
   border: 1px solid color-mix(in srgb, var(--cor-fria) 22%, transparent);
   border-radius: 16px;
+}
+
+@media (max-width: 760px) {
+  .hero__texto {
+    justify-items: center;
+    width: 100%;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .hero__titulo,
+  .hero__frase {
+    max-width: 100%;
+  }
+
+  .hero__frase {
+    line-height: 1.625;
+  }
+
+  .hero__pedido {
+    justify-items: center;
+  }
+
+  .hero__pedido .botao {
+    margin-inline: auto;
+  }
 }
 
 @media (min-width: 761px) {
