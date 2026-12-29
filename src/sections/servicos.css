@@ -4,19 +4,23 @@
   overflow-x: clip;
   background: var(--cor-papel);
   color: var(--cor-tinta);
+  padding: calc(var(--nav-h) + 36px) 0 10vh;
+  scroll-margin-top: calc(var(--nav-h) + 12px);
+}
+
+#servicos {
+  scroll-margin-top: calc(var(--nav-h) + 12px);
 }
 
 .servicos__palco {
   position: relative;
-  height: 100svh;
-  min-height: 620px;
-  overflow: hidden;
+  display: grid;
+  gap: 22px;
+  overflow-x: clip;
 }
 
 .servicos__palavra {
-  position: absolute;
-  left: var(--margem);
-  top: calc(var(--nav-h) + 24px);
+  margin: 0 var(--margem);
   font-family: var(--ff-texto);
   font-weight: 500;
   font-size: clamp(28px, 5vw, 44px);
@@ -26,26 +30,48 @@
 }
 
 .servicos__fila {
-  position: absolute;
-  top: 54%;
-  left: 0;
   display: flex;
   align-items: stretch;
-  gap: 18px;
-  width: max-content;
-  translate: 0 -50%;
+  gap: 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-inline: max(24px, calc((100% - min(78vw, 300px)) / 2));
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.servicos__fila::-webkit-scrollbar {
+  display: none;
 }
 
 .prato {
   position: relative;
+  display: flex;
   flex: none;
-  width: min(78vw, 280px);
+  flex-direction: column;
+  width: min(78vw, 300px);
+  min-height: 100%;
   padding: 12px;
-  border: 1px solid var(--cor-quente);
+  border: 1px solid color-mix(in srgb, var(--cor-fria) 18%, transparent);
   border-radius: var(--raio);
   background: var(--cor-quente);
   color: var(--cor-tinta);
   box-shadow: none;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  transform: scale(0.94);
+  opacity: 0.75;
+  transition: transform 300ms var(--ease-out), opacity 300ms var(--ease-out), border-color 300ms var(--ease-out);
+  cursor: pointer;
+}
+
+.prato.is-ativo {
+  transform: scale(1);
+  opacity: 1;
+  border-color: color-mix(in srgb, var(--cor-fria) 40%, transparent);
 }
 
 .prato img {
@@ -77,30 +103,84 @@
 
 .prato__desc {
   margin-top: 6px;
+  min-height: 4.2em;
   font-size: 14.5px;
   line-height: 1.4;
   font-weight: 400;
 }
 
+.servicos__dots {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.servicos__dot {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.servicos__dot::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 18px auto;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--cor-fria) 35%, transparent);
+}
+
+.servicos__dot.is-ativo::before {
+  background: var(--cor-fria);
+}
+
 .servicos__botao {
-  position: absolute;
-  left: 50%;
-  bottom: 5vh;
-  translate: -50% 0;
-  z-index: 3;
+  justify-self: center;
 }
 
 @media (min-width: 761px) {
-  .servicos__fila {
+  .servicos {
+    padding: calc(var(--nav-h) + 48px) var(--margem) 12vh;
+  }
+
+  .servicos__palco {
+    width: min(100%, 1120px);
+    margin: 0 auto;
     gap: 28px;
-    top: 56%;
+  }
+
+  .servicos__palavra {
+    margin: 0;
+  }
+
+  .servicos__fila {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    overflow: visible;
+    padding: 0;
+    scroll-snap-type: none;
   }
 
   .prato {
-    width: 290px;
+    width: auto;
+    transform: none;
+    opacity: 1;
+    border-color: color-mix(in srgb, var(--cor-fria) 22%, transparent);
+    cursor: default;
   }
 
-  .servicos__botao {
-    bottom: 7vh;
+  .servicos__dots {
+    display: none;
+  }
+}
+
+@media (min-width: 1100px) {
+  .servicos__fila {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }

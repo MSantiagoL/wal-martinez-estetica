@@ -1,7 +1,7 @@
 // Ordem de inicialização. O CSS não entra por aqui: ele vem por <link> no index.html (src/styles/site.css), senão no
 // dev do Vite a página aparece crua por um instante a cada recarregamento.
 //   1. espera as fontes e mede as palavras com data-fit
-//   2. cria as animações presas à rolagem (hero, dia, serviços, fecho)
+//   2. cria as animações presas à rolagem (hero, dia, fecho) e o carrossel de serviços
 //   3. roda a abertura com a rolagem parada, libera a rolagem e toca a entrada do hero
 // ?pronto pula a abertura e a entrada (para conferir uma seção depressa).
 import { gsap } from 'gsap';
