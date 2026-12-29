@@ -1,0 +1,11 @@
+node_modules/
+dist/
+_teste/
+.env
+.env*
+.env.*
+arquivos/
+COMECE-AQUI.md
+PROMPT.md
+AGENTS.md
+CLAUDE.md

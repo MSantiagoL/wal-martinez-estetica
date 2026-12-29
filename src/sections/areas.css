@@ -1,0 +1,164 @@
+.areas {
+  padding: calc(var(--nav-h) + 48px) var(--margem) 10vh;
+  background: var(--cor-papel);
+  color: var(--cor-tinta);
+}
+
+#areas {
+  scroll-margin-top: calc(var(--nav-h) + 4px);
+}
+
+.areas__caixa {
+  display: grid;
+  justify-items: center;
+  gap: 28px;
+  width: min(100%, 56rem);
+  margin: 0 auto;
+}
+
+.areas__cabeca {
+  display: grid;
+  gap: 10px;
+  width: min(100%, 640px);
+  text-align: center;
+}
+
+.areas__titulo {
+  font-family: var(--ff-texto);
+  font-weight: 500;
+  font-size: clamp(28px, 5vw, 44px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.areas__frase {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.areas__foto {
+  position: relative;
+  overflow: visible;
+  width: 100%;
+  aspect-ratio: 1600 / 1067;
+  margin: 0;
+  border-radius: var(--raio);
+  background: var(--cor-quente);
+}
+
+.areas__foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--raio);
+}
+
+.areas__marcas {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.areas__marca {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.areas__marca--esq {
+  transform: translate(-100%, -50%);
+}
+
+.areas__marca--dir {
+  transform: translate(0, -50%);
+}
+
+.areas__rotulo {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-tinta);
+  white-space: nowrap;
+  text-shadow: 0 0 10px var(--cor-papel), 0 0 6px var(--cor-quente);
+}
+
+.areas__risco {
+  display: block;
+  width: 36px;
+  border-top: 1px dashed var(--cor-fria);
+  pointer-events: none;
+}
+
+.areas__ponto {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border: 1.5px solid var(--cor-papel);
+  border-radius: 50%;
+  background: var(--cor-fria);
+  pointer-events: none;
+}
+
+.areas__marca--sobrancelhas { left: 66%; top: 32%; }
+.areas__marca--pele { left: 56%; top: 46%; }
+.areas__marca--depilacao { left: 68%; top: 66%; }
+.areas__marca--corpo { left: 28%; top: 86%; }
+.areas__marca--fisio { left: 52%; top: 82%; }
+
+.areas__lista {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.areas__botao {
+  min-width: 180px;
+}
+
+@media (max-width: 760px) {
+  .areas__risco { width: 18px; }
+  .areas__rotulo {
+    font-size: 10px;
+    letter-spacing: 0.04em;
+  }
+
+  .areas__marca--esq .areas__rotulo,
+  .areas__marca--dir .areas__rotulo {
+    max-width: 5.4em;
+    white-space: normal;
+    line-height: 1.15;
+  }
+
+  .areas__marca--sobrancelhas { left: 66%; top: 32%; }
+  .areas__marca--pele { left: 56%; top: 46%; }
+  .areas__marca--depilacao { left: 68%; top: 66%; }
+  .areas__marca--corpo { left: 34%; top: 86%; }
+  .areas__marca--fisio { left: 52%; top: 82%; }
+}
+
+@media (min-width: 761px) {
+  .areas {
+    padding-top: calc(var(--nav-h) + 56px);
+    padding-bottom: 12vh;
+  }
+
+  .areas__risco {
+    width: 56px;
+  }
+
+  .areas__rotulo {
+    font-size: 12px;
+  }
+}

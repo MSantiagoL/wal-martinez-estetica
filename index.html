@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wal Martinez · Fisioterapeuta, estética e depilação</title>
+  <meta name="description" content="Wal Martinez, fisioterapeuta. Saúde, beleza, estética e depilação. Atendimento somente com hora marcada.">
+  <meta name="theme-color" content="#fbf8f3">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <!-- primeira pintura: nunca a página crua. O tema e a cor da abertura ligam aqui, antes de qualquer arquivo;
+       a folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.style.backgroundColor = '#fbf8f3';
+      document.querySelector('meta[name="theme-color"]').content = '#fbf8f3';
+      d.classList.add('js');
+    })();
+  </script>
+  <style>
+    body { margin: 0; }
+    html:not(.assentou) .botao, html:not(.assentou) .nav a { transition: none !important; }
+    .js .loader [data-passo] { visibility: hidden; }
+    .loader__passo span:not(:first-child) { display: none; }
+  </style>
+  <link rel="stylesheet" href="/src/styles/site.css">
+  <link rel="preload" as="image" href="/img/wal-perfil.webp" fetchpriority="high">
+</head>
+<body>
+  <!-- @secao loader -->
+  <!-- @secao nav -->
+  <main>
+    <!-- @secao hero -->
+    <!-- @secao areas -->
+    <!-- @secao dia -->
+    <!-- @secao servicos -->
+    <!-- @secao depoimentos -->
+    <!-- @secao perguntas -->
+    <!-- @secao fecho -->
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

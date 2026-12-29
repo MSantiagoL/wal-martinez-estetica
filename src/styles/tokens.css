@@ -1,0 +1,36 @@
+/* Cores em papéis, nunca pelo nome: trocar a paleta é mudar só este bloco (e a cor de fundo do <head> do index.html).
+   Paleta da Wal Martinez: fundo claro, superfície bege, destaque dourado, detalhe marrom e tinta escura.
+   Contraste: texto --cor-tinta sobre --cor-hero, --cor-papel, --cor-quente e --cor-acento; texto --cor-papel
+   só sobre --cor-tinta. --cor-fria entra em bordas, detalhes e títulos grandes, não como fundo de texto miúdo. */
+:root {
+  --cor-hero: #fbf8f3;
+  --cor-papel: #fbf8f3;
+  --cor-tinta: #2b2622;
+  --cor-fria: #8c6d46;
+  --cor-quente: #eadbc8;
+  --cor-acento: #c8a97e;
+  --cor-destaque: #c8a97e;
+  --cor-sombra: color-mix(in srgb, var(--cor-tinta) 28%, transparent);
+
+  --ff-display: 'Zen Kaku Gothic New', system-ui, sans-serif;
+  --ff-texto: 'Zen Kaku Gothic New', system-ui, sans-serif;
+
+  --sombra: none;
+  --sombra-caixa: none;
+
+  --raio: 18px;
+  --borda: 1px;
+  --margem: clamp(16px, 3vw, 44px);
+  --nav-h: 96px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 760px) {
+  :root {
+    --nav-h: 82px;
+    --borda: 1px;
+    --raio: 14px;
+    --sombra-caixa: none;
+  }
+}

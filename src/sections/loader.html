@@ -1,0 +1,25 @@
+<!-- Abertura: cada parte do desenho com data-passo entra na ordem, do jeito de data-jeito. -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__box">
+    <svg class="flor" viewBox="0 0 240 170" role="img">
+      <ellipse class="flor__sombra" data-sombra cx="120" cy="150" rx="92" ry="10" />
+      <g data-passo="1" data-jeito="sobe">
+        <path class="flor__vaso" d="M78 118c0-8 18-14 42-14s42 6 42 14v18c0 10-18 16-42 16s-42-6-42-16z" />
+      </g>
+      <g data-passo="2" data-jeito="estala">
+        <path class="flor__haste" d="M120 118c0-28 2-48 0-70" />
+        <path class="flor__folha" d="M120 86c-22-4-34-18-30-30 16 4 28 16 30 30z" />
+      </g>
+      <g data-passo="3" data-jeito="cai">
+        <circle class="flor__petala" cx="120" cy="42" r="16" />
+        <circle class="flor__petala" cx="102" cy="54" r="16" />
+        <circle class="flor__petala" cx="138" cy="54" r="16" />
+        <circle class="flor__petala" cx="108" cy="72" r="16" />
+        <circle class="flor__petala" cx="132" cy="72" r="16" />
+      </g>
+      <circle class="flor__miolo" data-passo="4" data-jeito="desce" cx="120" cy="58" r="12" />
+    </svg>
+    <p class="loader__passo" aria-live="polite"><span>Preparando a sala…</span><span>Cuidando de cada detalhe…</span><span>No seu tempo…</span><span>Pode entrar.</span></p>
+  </div>
+  <svg class="loader__onda" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 0h1440v40c-120 50-240 70-360 50S840 20 720 40 480 110 360 100 120 30 0 60z" /></svg>
+</div>

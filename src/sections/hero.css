@@ -1,0 +1,81 @@
+.hero {
+  display: grid;
+  gap: 28px;
+  min-height: 100svh;
+  padding: calc(var(--nav-h) + 36px) var(--margem) 40px;
+  background: var(--cor-hero);
+  color: var(--cor-tinta);
+}
+
+.hero__texto {
+  display: grid;
+  align-content: center;
+  gap: 16px;
+  max-width: 34rem;
+}
+
+.hero__kicker {
+  font-size: clamp(28px, 8vw, 42px);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+}
+
+.hero__kicker span {
+  font-style: italic;
+  color: var(--cor-fria);
+  font-weight: 400;
+}
+
+.hero__titulo {
+  font-family: var(--ff-texto);
+  font-size: clamp(28px, 7vw, 52px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.hero__frase {
+  max-width: 34ch;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.hero__pedido {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+  margin-top: 8px;
+}
+
+.hero__hoje {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--cor-fria);
+}
+
+.hero__retrato {
+  width: min(100%, 240px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+  justify-self: center;
+  border: 1px solid var(--cor-quente);
+  border-radius: var(--raio);
+}
+
+@media (min-width: 761px) {
+  .hero {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 6vw;
+    padding-top: calc(var(--nav-h) + 4vh);
+    padding-bottom: 8vh;
+  }
+
+  .hero__retrato {
+    width: min(100%, 460px);
+    justify-self: end;
+  }
+}

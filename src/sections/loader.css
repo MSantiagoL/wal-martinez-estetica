@@ -1,0 +1,77 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: var(--cor-hero);
+  color: var(--cor-tinta);
+  --flor-vaso: #eadbc8;
+  --flor-folha: #8c6d46;
+  --flor-petala: #c8a97e;
+  --flor-miolo: #2b2622;
+}
+
+.loader__box {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+}
+
+.flor {
+  width: min(52vw, 260px);
+  overflow: visible;
+}
+
+.flor__sombra {
+  fill: color-mix(in srgb, var(--cor-tinta) 12%, transparent);
+}
+
+.flor__vaso {
+  fill: var(--flor-vaso);
+  stroke: var(--cor-fria);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.flor__haste {
+  fill: none;
+  stroke: var(--cor-fria);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.flor__folha {
+  fill: var(--flor-folha);
+  stroke: var(--cor-fria);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.flor__petala {
+  fill: var(--flor-petala);
+  stroke: var(--cor-fria);
+  stroke-width: 2;
+}
+
+.flor__miolo {
+  fill: var(--flor-miolo);
+  stroke: var(--cor-fria);
+  stroke-width: 2;
+}
+
+.loader__passo {
+  font-family: var(--ff-display);
+  font-size: clamp(18px, 2vw, 24px);
+  letter-spacing: 0.01em;
+  min-height: 1.4em;
+}
+
+.loader__onda {
+  position: absolute;
+  top: calc(100% - 1px); /* 1 px por baixo da caixa: sem fresta na subida */
+  left: 0;
+  width: 100%;
+  height: clamp(50px, 8vw, 120px);
+  fill: var(--cor-hero);
+}

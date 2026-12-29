@@ -1,0 +1,106 @@
+.servicos {
+  position: relative;
+  z-index: 2;
+  overflow-x: clip;
+  background: var(--cor-papel);
+  color: var(--cor-tinta);
+}
+
+.servicos__palco {
+  position: relative;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+}
+
+.servicos__palavra {
+  position: absolute;
+  left: var(--margem);
+  top: calc(var(--nav-h) + 24px);
+  font-family: var(--ff-texto);
+  font-weight: 500;
+  font-size: clamp(28px, 5vw, 44px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--cor-tinta);
+}
+
+.servicos__fila {
+  position: absolute;
+  top: 54%;
+  left: 0;
+  display: flex;
+  align-items: stretch;
+  gap: 18px;
+  width: max-content;
+  translate: 0 -50%;
+}
+
+.prato {
+  position: relative;
+  flex: none;
+  width: min(78vw, 280px);
+  padding: 12px;
+  border: 1px solid var(--cor-quente);
+  border-radius: var(--raio);
+  background: var(--cor-quente);
+  color: var(--cor-tinta);
+  box-shadow: none;
+}
+
+.prato img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: calc(var(--raio) - 6px);
+}
+
+.prato__topo {
+  margin-top: 14px;
+}
+
+.prato h3 {
+  font-family: var(--ff-texto);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.prato__info {
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-tinta);
+}
+
+.prato__desc {
+  margin-top: 6px;
+  font-size: 14.5px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.servicos__botao {
+  position: absolute;
+  left: 50%;
+  bottom: 5vh;
+  translate: -50% 0;
+  z-index: 3;
+}
+
+@media (min-width: 761px) {
+  .servicos__fila {
+    gap: 28px;
+    top: 56%;
+  }
+
+  .prato {
+    width: 290px;
+  }
+
+  .servicos__botao {
+    bottom: 7vh;
+  }
+}
