@@ -42,15 +42,21 @@
 }
 
 .hora__fotos {
-  width: min(100%, 240px);
+  width: 100%;
+  max-width: 28rem;
+  margin-inline: auto;
 }
 
 .hora__fotos img {
+  display: block;
   width: 100%;
+  height: auto;
+  max-height: 38svh;
+  margin-inline: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border: 1px solid var(--cor-quente);
-  border-radius: var(--raio);
+  border-radius: 16px;
 }
 
 @media (min-width: 761px) {
@@ -74,6 +80,13 @@
     align-self: center;
     justify-self: end;
     width: min(100%, 420px);
+    max-width: none;
+    margin-inline: 0;
+  }
+
+  .hora__fotos img {
+    max-height: none;
+    border-radius: var(--raio);
   }
 
   .hora__texto {

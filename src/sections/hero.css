@@ -3,7 +3,7 @@
   gap: 28px;
   min-height: 100svh;
   padding: calc(var(--nav-h) + 36px) var(--margem) 40px;
-  background: var(--cor-hero);
+  background: linear-gradient(180deg, var(--cor-quente) 0%, var(--cor-hero) 100%);
   color: var(--cor-tinta);
 }
 
@@ -57,13 +57,18 @@
 }
 
 .hero__retrato {
-  width: min(100%, 240px);
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  height: auto;
+  max-height: 38svh;
+  margin-inline: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 18%;
   justify-self: center;
-  border: 1px solid var(--cor-quente);
-  border-radius: var(--raio);
+  border: 1px solid color-mix(in srgb, var(--cor-fria) 22%, transparent);
+  border-radius: 16px;
 }
 
 @media (min-width: 761px) {
@@ -77,6 +82,8 @@
 
   .hero__retrato {
     width: min(100%, 460px);
+    max-width: none;
+    max-height: none;
     justify-self: end;
   }
 }
